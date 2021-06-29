@@ -1,0 +1,3 @@
+Ajoutez rapidement OST au compte Office 365 en utilisant l'outil de migration Vartika OST vers Office 365 qui est capable de récupérer des fichiers OST et également de convertir OST en Office 365 avec des e-mails, des tâches, un calendrier, des contacts, des images, des journaux et des propriétés méta (Cci, Cc , À, De, Objet)........
+
+**[Convertisseur OST vers Office 365](https://www.vartikasoftware.com/product/vs-ost-to-office365-converter.html)**
