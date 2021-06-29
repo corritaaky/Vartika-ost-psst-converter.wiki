@@ -1,0 +1,3 @@
+L'outil de conversion de fichiers Vartika OST permet de récupérer le fichier OST avec tous les éléments de la boîte aux lettres tels que les e-mails, les notes, les pièces jointes, les contacts, les éléments envoyés, les éléments supprimés, les journaux (À, CC, BCC, De, Objet, Objet, Date et heure). Les fonctionnalités réelles de l'outil de migration permettent également aux utilisateurs d'importer des fichiers OST vers des fichiers PST, des fichiers Office 365, Zimbra, Gmail, EML, EMLX, vCard, ICS, MSG, PST, un serveur Live Exchange, MBOX, etc. .
+
+**[Convertisseur OST Logiciel](https://www.vartikasoftware.com/fr/ost.html)**
