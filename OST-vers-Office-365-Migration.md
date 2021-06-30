@@ -1,0 +1,2 @@
+Si vous souhaitez convertir les messages OST en Office 365 en masse, utilisez l'excellent logiciel de conversion OST en Office 365. Ce programme OST vers Office 365 vous permet d'examiner la pertinence de la pièce jointe en voyant le fichier dans son intégralité, y compris tous les détails. En utilisant cet outil de migration ost vers office365 pour migrer d'OST vers Office 365, OLM, Gmail, Live Exchange Server, Zimbra, PST, EML, MSG, vCal, vCard, EMLX et MBOX.
+https://www.vartikasoftware.com/product/vs-ost-to-office365-converter.html
